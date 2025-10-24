@@ -1,0 +1,62 @@
+
+/* SECTION UTAMA */
+.contact-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contact-section h1 {
+  font-size: 2rem;
+  color: #004d40;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* CONTAINER */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center; /* Menyusun vertikal tengah */
+  gap: 30px;
+}
+
+/* KOTAK CARD */
+.contact-card {
+  width: 300px;
+  height: 180px;
+  background: #e9e7e7;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column; /* agar teks bisa diatur vertikal */
+  justify-content: center; /* tengah secara vertikal */
+  align-items: center; /* tengah secara horizontal */
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card h3 {
+  color: #00695c;
+  margin-bottom: 10px;
+}
+
+.contact-card a {
+  color: #004d40;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
